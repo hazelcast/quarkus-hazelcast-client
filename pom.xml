@@ -269,6 +269,8 @@
                             <publishingServerId>release-repository</publishingServerId>
                             <waitUntil>published</waitUntil>
                             <autoPublish>true</autoPublish>
+                            <checksums>required</checksums>
+                            <deploymentName>quarkus-hazelcast-client</deploymentName>
                         </configuration>
                     </plugin>
                 </plugins>
